@@ -1,4 +1,4 @@
-# ðŸ“˜ Glossary & Decisions Log
+# Glossary & Decisions Log
 
 This document combines a glossary of terms and a log of key decisions made during the project.  
 It helps track important concepts, tools, and architecture choices, and gives visibility into why certain paths were taken.  
@@ -7,7 +7,7 @@ Maintaining this log promotes clarity, consistency, and thoughtful development â
 
 ---
 
-## ðŸ“š Glossary
+## Glossary
 
 | Term / Tool       | Definition |
 |-------------------|------------|
@@ -15,7 +15,7 @@ Maintaining this log promotes clarity, consistency, and thoughtful development â
 
 ---
 
-## ðŸ§  Decisions Log
+## Decisions Log
 
 | Date     | Decision | Reason |
 |----------|----------|--------|
