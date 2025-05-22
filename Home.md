@@ -15,4 +15,4 @@ Welcome to the development wiki for our multiplayer game project built with **Go
 - [Architecture](Architecture)
 - [Multiplayer Research](Multiplayer-Research)
 - [Progress Logs](Progress-Logs)
-- [Glossary/ Decisions Log](Glossary/ Decisions Log)
+- [Glossary/ Decisions Log](Glossary/Decisions-Log)
