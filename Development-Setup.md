@@ -22,4 +22,10 @@
 ---
 
 ## Folder Structure
-
+```bash
+.
+├── godot-project/ # Game files
+├── backend/ # Backend services
+├── weekly-progress/ # Logs by week
+├── docs/ # Technical docs
+├── media/ # Images & videos
