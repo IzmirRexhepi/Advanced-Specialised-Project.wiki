@@ -1,13 +1,17 @@
-# Game Project Wiki
+# Multiplayer Game Project Wiki
 
-This wiki documents the structure, research, and decisions of the multiplayer game project using Godot and Nakama.
+Welcome to the development wiki for our multiplayer game project built with **Godot** and **Nakama**. This space tracks architecture, decisions, progress, and research throughout development.
 
-## Repository Structure
-See [weekly-progress/week1.md](../blob/main/weekly-progress/week1.md) for initial setup tasks.
+## Team
+- Solo developer
 
-## Tools Used
-- Godot (game engine)
-- Nakama (backend server)
-- Codecks (task management)
-- GitHub (repo, wiki)
-- Miro (design planning)
+## Project Goals
+- Build a real-time multiplayer prototype in Godot
+- Research and implement robust backend using Nakama
+- Deliver weekly logs and technical documentation
+
+## Key Sections
+- [Development Setup](Development-Setup)
+- [Architecture](Architecture)
+- [Multiplayer Research](Multiplayer-Research)
+- [Progress Logs](Progress-Logs)
