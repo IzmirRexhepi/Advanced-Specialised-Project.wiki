@@ -32,4 +32,3 @@
 
 
 Check the root `README.md` for more.
-Check the root `README.md` for more.
