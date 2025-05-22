@@ -29,3 +29,7 @@
 ├── weekly-progress/ # Logs by week
 ├── docs/ # Technical docs
 ├── media/ # Images & videos
+
+
+Check the root `README.md` for more.
+Check the root `README.md` for more.
