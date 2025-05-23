@@ -2,7 +2,7 @@
 
 ## Overview
 
-The architecture follows a **Client-Server** model using Nakama for backend logic, user sessions, and matchmaking.
+The architecture follows a **[]** model using Nakama or Open sourcre solution for backend logic, user sessions and matchmaking.
 
 ## Diagram
 
@@ -13,7 +13,7 @@ The architecture follows a **Client-Server** model using Nakama for backend logi
 ## Components
 
 - **Client**: Godot game client, handles UI and input
-- **Server (Nakama)**:
+- **Server ([])**:
   - Auth & session management
   - Matchmaking
   - Real-time sync (via RPC / sockets)
