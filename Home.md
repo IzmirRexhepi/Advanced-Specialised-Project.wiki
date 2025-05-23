@@ -1,6 +1,6 @@
 # Multiplayer Game Project Wiki
 
-Welcome to the development wiki for our multiplayer game project built with **Godot** and **Nakama**. This space tracks architecture, decisions, progress, and research throughout development.
+Welcome to the development wiki for my multiplayer game project built with **Godot** and **Nakama**. This space tracks architecture, decisions, progress, and research throughout development.
 
 ## Team
 - Solo developer
