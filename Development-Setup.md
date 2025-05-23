@@ -9,15 +9,13 @@
 ### Backend
 1. Navigate to `backend/`.
 2. Install dependencies as documented in `README.md`.
-3. Run services (e.g., Nakama) using Docker or your system.
+3. Run services (e.g., []) using Docker or your system.
 
 ---
 
 ## Dependencies
 - **Godot 4.x**
-- **Nakama** server
 - **Docker** (optional, for backend)
-- Python (for scripting or tools if used)
 
 ---
 
