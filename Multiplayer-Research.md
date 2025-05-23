@@ -1,6 +1,6 @@
 # Multiplayer Architecture Research
 
-## 🛠 Models Considered
+## Models Considered
 
 | Model       | Description                                        | Suitability          |
 |-------------|----------------------------------------------------|----------------------|
