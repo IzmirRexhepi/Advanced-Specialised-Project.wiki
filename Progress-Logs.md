@@ -4,7 +4,7 @@ This section links to weekly status updates and reflections.
 
 ## Logs
 
-- [Week 1](./weekly-progress/weekX.md)
+- [Week 1](../weekly-progress/weekX.md)
 - *(links will be add as new weeks are logged)*
 
 Each week includes:
