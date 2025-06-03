@@ -9,7 +9,7 @@ Network architecture is a wide phrase that refers to the framework of communicat
 
 The phrase "game networking model" refers to the network implementation used in games, which might be client-server or peer-to-peer.  More information or examples of game networking models [AddNetworkModelRef].
 
-## Why is a game's multiplayer architecture important?
+## Why is a multiplayer architecture important?
 
 Multiplayer architecture is essential for scaling a game to handle more players and gaming servers while maintaining fairness and avoiding latency and crashes.   As a consequence, players may join games immediately and enjoy a seamless, exciting gaming experience.
 
